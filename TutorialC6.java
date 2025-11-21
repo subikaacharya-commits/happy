@@ -11,7 +11,7 @@ public class TutorialC6
     static int rtr;
     public static void main (String[] args)
     {
-        int age =18;
+        int age =19;
         System.out.println(age);
         //<class Name ><variable>= new<className>();
         TutorialC6 t1=new TutorialC6();
